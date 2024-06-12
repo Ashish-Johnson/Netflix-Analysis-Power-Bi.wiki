@@ -1,0 +1,1 @@
+[Access the Dashboard](https://app.powerbi.com/reportEmbed?reportId=42ad8f97-4670-48fd-aee3-156b02e07a46&autoAuth=true&ctid=4a5378f9-29f4-4d3e-be89-669d03ada9d8)
